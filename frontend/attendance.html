@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="attendance-page">
+
+    <header>
+        <h1>E-Attendance with Face ID</h1>
+        <p>Attendance Management</p>
+    </header>
+
+    <main>
+        <h2>Take Attendance</h2>
+
+        <p id="classInfo"></p>
+
+        <div class="camera-container">
+            <h3>Camera Preview</h3>
+
+            <video id="camera" autoplay playsinline></video>
+
+            <br><br>
+
+            <button id="startCamera">Start Camera</button>
+            <button id="stopCamera">Stop Camera</button>
+        </div>
+
+        <div class="attendance-records">
+            <h3>Attendance Records</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Student Name</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="attendanceTable"></tbody>
+            </table>
+
+            <br>
+
+            <button id="confirmAttendance">Confirm Attendance</button>
+        </div>
+
+        <br>
+
+        <a href="dashboard.html">Back to Dashboard</a>
+    </main>
+
+    <footer>
+        <p>E-Attendance Management System</p>
+    </footer>
+
+    <script src="attendance.js"></script>
+
+</body>
+</html>

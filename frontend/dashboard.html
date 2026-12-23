@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <header>
+            <h1>Faculty Dashboard</h1>
+            <p id="welcomeMessage">Welcome!</p>
+            <button id="logoutButton">Logout</button>
+        </header>
+
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Present Students</h3>
+                <h2 id="presentStudents">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Absent Students</h3>
+                <h2 id="absentStudents">0</h2>
+            </div>
+
+        </section>
+
+        <section class="attendance-section">
+
+            <h2>Start Attendance</h2>
+
+            <label for="classSelect">Select Class:</label>
+
+            <select id="classSelect">
+                <option value="">Select a class</option>
+            </select>
+
+            <label for="attendanceDate">Select Date:</label>
+
+            <input type="date" id="attendanceDate">
+
+            <button id="startAttendance">Start Attendance</button>
+
+        </section>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

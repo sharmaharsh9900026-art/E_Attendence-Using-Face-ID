@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Header */
+
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+/* Homepage */
+
+main {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+main h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Footer */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}
+
+/* Homepage Footer */
+
+body:not(.login-page) footer {
+    position: fixed;
+    bottom: 0;
+}
+
+/* Login Page */
+
+.login-page main {
+    padding: 65px 20px;
+}
+
+.login-container {
+    max-width: 450px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.login-container h2 {
+    margin-bottom: 30px;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.login-container button {
+    width: 100%;
+}
+
+.login-container a {
+    display: inline-block;
+    margin-top: 25px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}
+
+.login-page footer {
+    position: static;
+}
+/* Faculty Dashboard */
+
+.dashboard-page main {
+    padding: 60px 30px;
+}
+
+.dashboard-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 40px auto;
+}
+
+.dashboard-card {
+    background: white;
+    width: 220px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card h3 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.dashboard-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.attendance-section {
+    background: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.attendance-section h2 {
+    margin-bottom: 25px;
+}
+
+.attendance-section select,
+.attendance-section input {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.logout-button {
+    background: #dc2626;
+}
+
+.logout-button:hover {
+    background: #b91c1c;
+}
+
+.dashboard-page footer {
+    position: static;
+}
+
+/* Attendance Page */
+
+.attendance-page main {
+    padding: 50px 20px;
+}
+
+.camera-container,
+.attendance-records {
+    background: white;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.camera-container video {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    background: #1e293b;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.camera-container h3,
+.attendance-records h3 {
+    margin-bottom: 25px;
+}
+
+.attendance-records table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.attendance-records th,
+.attendance-records td {
+    border: 1px solid #cbd5e1;
+    padding: 14px;
+    text-align: center;
+}
+
+.attendance-records th {
+    background: #172554;
+    color: white;
+}
+
+.attendance-page footer {
+    position: static;
+}
